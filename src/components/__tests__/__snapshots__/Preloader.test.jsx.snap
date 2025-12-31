@@ -1,0 +1,23 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[` 1`] = `
+<div
+  class="progress"
+  role="progressbar"
+>
+  <div
+    class="indeterminate"
+  />
+</div>
+`;
+
+exports[`Preloader render correctly 1`] = `
+<div
+  class="progress"
+  role="progressbar"
+>
+  <div
+    class="indeterminate"
+  />
+</div>
+`;
